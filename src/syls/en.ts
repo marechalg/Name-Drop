@@ -1,0 +1,3 @@
+export const syls: string[] = [
+  'ab', 'ac', 'ad', 'al', 'an', 'ar', 'at', 'ba', 'be', 'bi', 'bo', 'ca', 'ce', 'ch', 'ci', 'co', 'da', 'de', 'di', 'do', 'el', 'en', 'er', 'es', 'ex', 'fa', 'fe', 'fi', 'fo', 'ge', 'gi', 'go', 'ha', 'he', 'hi', 'ho', 'id', 'il', 'in', 'ir', 'is', 'it', 'ja', 'jo', 'ka', 'ke', 'ki', 'ko', 'la', 'le', 'li', 'lo', 'ma', 'me', 'mi', 'mo', 'na', 'ne', 'ni', 'no', 'ob', 'od', 'of', 'ol', 'on', 'op', 'or', 'ot', 'pa', 'pe', 'pi', 'po', 'qu', 'ra', 're', 'ri', 'ro', 'sa', 'se', 'sh', 'si', 'so', 'st', 'ta', 'te', 'th', 'ti', 'to', 'tr', 'un', 'up', 'ur', 'us', 'ut', 'va', 've', 'vi', 'vo', 'wa', 'we', 'wi', 'wo', 'xe', 'ya', 'ye', 'yo', 'za', 'ze', 'zi', 'zo'
+];
